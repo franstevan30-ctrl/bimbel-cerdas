@@ -1,8 +1,8 @@
 # Bimbel Cerdas - Website Pendaftaran Bimbingan Belajar
 
 ## Identitas
-- Nama: **[ISI NAMA]**
-- NIM: **[ISI NIM]**
+- Nama: Fran Stevan Tampubolon
+- NIM: 241091700545
 - Nomor absensi: 8
 - Tema: Website Pendaftaran Bimbingan Belajar
 
@@ -37,8 +37,8 @@ HTML, CSS, JavaScript, jQuery 3.7.1 (CDN), AJAX, JSON
 AJAX tidak berjalan jika `index.html` dibuka dengan klik ganda (`file://`). Koneksi internet diperlukan untuk jQuery CDN.
 
 ## Tautan
-- Website: **[ISI LINK GITHUB PAGES]**
-- Video tutorial: **[ISI LINK VIDEO]**
+- Website: 
+- Video tutorial: 
 
 ## Screenshot
 Simpan gambar dengan nama berikut di folder `screenshots/`.
