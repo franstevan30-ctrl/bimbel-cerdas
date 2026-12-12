@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bimbel Cerdas | Pendaftaran Bimbingan Belajar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#beranda">Bimbel Cerdas</a>
+    <button id="tombolMenu" type="button" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="#beranda">Beranda</a><a href="#program">Program</a><a href="#daftar">Daftar</a><a href="#peserta">Peserta</a><a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+  <main>
+    <section id="beranda" class="hero">
+      <div>
+        <h1>Belajar terarah bersama mentor, dari SD sampai SMA</h1>
+        <p>Bimbel Cerdas membantu siswa memahami pelajaran sekolah lewat kelas kecil. Lihat program, jadwal, dan mentor, lalu daftar secara online.</p>
+        <a class="tombol" href="#daftar">Daftar sekarang</a>
+      </div>
+      <img src="images/belajar.svg" alt="Ilustrasi buku dan pensil">
+    </section>
+
+    <section id="program">
+      <h2>Program belajar</h2>
+      <p id="statusAjax" role="status">Memuat data program...</p>
+      <label for="cari">Cari program atau mata pelajaran</label>
+      <input type="search" id="cari" placeholder="Contoh: Matematika">
+      <div id="daftarProgram" class="grid"></div>
+    </section>
+
+    <section id="daftar">
+      <h2>Formulir pendaftaran</h2>
+      <p>Kolom bertanda * wajib diisi.</p>
+      <form id="formDaftar" novalidate>
+        <div><label for="nama">Nama lengkap *</label><input id="nama" autocomplete="name"><small class="error"></small></div>
+        <div><label for="email">Email *</label><input type="email" id="email" placeholder="nama@email.com"><small class="error"></small></div>
+        <div><label for="telepon">Nomor telepon *</label><input type="tel" id="telepon" placeholder="08xxxxxxxxxx"><small class="error"></small></div>
+        <div><label for="pilihan">Program *</label><select id="pilihan"><option value="">Pilih program</option></select><small class="error"></small><small id="infoProgram"></small></div>
+        <div><label for="tanggal">Tanggal mulai *</label><input type="date" id="tanggal"><small class="error"></small></div>
+        <div class="penuh"><label for="catatan">Keterangan tambahan</label><textarea id="catatan" rows="3" maxlength="150"></textarea><small id="hitung">0/150 karakter</small></div>
+        <button class="tombol" type="submit">Kirim pendaftaran</button>
+      </form>
+      <p id="notifikasi" role="alert"></p>
+    </section>
+
+    <section id="peserta">
+      <h2>Daftar peserta</h2>
+      <p>Total peserta: <strong id="total">0</strong></p>
+      <div class="gulir">
+        <table>
+          <thead><tr><th>No</th><th>Nama</th><th>Kontak</th><th>Program</th><th>Mulai</th><th>Keterangan</th><th>Aksi</th></tr></thead>
+          <tbody id="isiTabel"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <article>
+        <p>Alamat (contoh): Jl. Pendidikan No. 8, Serang, Banten</p>
+        <p>Telepon (contoh): 0812-0000-0000</p>
+        <p>Email (contoh): halo@bimbelcerdas.example</p>
+      </article>
+    </section>
+  </main>
+  <footer>&copy; 2026 Bimbel Cerdas. Project UAS Pemrograman Web 1.</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

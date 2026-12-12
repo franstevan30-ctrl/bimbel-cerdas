@@ -1,0 +1,6 @@
+[
+  {"nama":"Paket SD","mapel":["Matematika","Bahasa Indonesia","IPA"],"jadwal":"Senin & Rabu, 15.00-16.30","mentor":"Kak Rani","biaya":250000},
+  {"nama":"Paket SMP","mapel":["Matematika","IPA","Bahasa Inggris"],"jadwal":"Selasa & Kamis, 15.30-17.00","mentor":"Kak Dimas","biaya":300000},
+  {"nama":"Paket SMA","mapel":["Matematika","Fisika","Kimia"],"jadwal":"Jumat 16.00-18.00 & Sabtu 09.00-11.00","mentor":"Kak Sinta","biaya":400000},
+  {"nama":"Persiapan UTBK","mapel":["Penalaran","Literasi","Matematika"],"jadwal":"Sabtu & Minggu, 13.00-15.00","mentor":"Kak Fajar","biaya":500000}
+]
