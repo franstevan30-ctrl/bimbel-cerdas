@@ -37,8 +37,8 @@ HTML, CSS, JavaScript, jQuery 3.7.1 (CDN), AJAX, JSON
 AJAX tidak berjalan jika `index.html` dibuka dengan klik ganda (`file://`). Koneksi internet diperlukan untuk jQuery CDN.
 
 ## Tautan
-- Website: 
-- Video tutorial: 
+- Website: https://franstevan30-ctrl.github.io/bimbel-cerdas/
+- Video tutorial: https://youtu.be/3OEc2sPoofc?is=_3aEIsLLk-cWeJEX
 
 ## Screenshot
 Simpan gambar dengan nama berikut di folder `screenshots/`.
