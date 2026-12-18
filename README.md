@@ -43,4 +43,4 @@ AJAX tidak berjalan jika `index.html` dibuka dengan klik ganda (`file://`). Kone
 ## Screenshot
 Simpan gambar dengan nama berikut di folder `screenshots/`.
 
-![Tampilan komputer](screenshots/bimbel.png)
+![Tampila komputer](screenshots/bimbel.png)
